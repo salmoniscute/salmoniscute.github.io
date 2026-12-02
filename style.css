@@ -32,7 +32,7 @@ body {
 }
 
 main {
-  max-width: 880px;
+  max-width: 1080px;
   margin: 0 auto;
   padding: 86px 24px 64px;
 }
@@ -51,7 +51,7 @@ section, main { scroll-margin-top: 64px; }
 }
 
 .topnav-inner {
-  max-width: 880px;
+  max-width: 1080px;
   margin: 0 auto;
   padding: 14px 24px;
   display: flex;
@@ -110,7 +110,7 @@ h1 {
 }
 
 .intro {
-  max-width: 62ch;
+  max-width: 72ch;
   margin: 0 0 0.75rem;
 }
 
