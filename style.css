@@ -414,3 +414,24 @@ footer { margin-top: 3rem; }
   border: 0;
   border-radius: 12px;
 }
+
+/* Skill tags under each internship */
+
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0.45rem 0 0;
+  padding: 0;
+}
+
+.tags li {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--muted);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0 0.65em;
+  white-space: nowrap;
+}
