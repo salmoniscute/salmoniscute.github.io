@@ -427,11 +427,11 @@ footer { margin-top: 3rem; }
 }
 
 .tags li {
-  font-size: 0.78rem;
-  line-height: 1.5;
-  color: var(--muted);
-  border: 1px solid var(--rule);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: var(--text);
+  border: 1px solid var(--faint);
   border-radius: 999px;
-  padding: 0 0.65em;
+  padding: 0.05em 0.75em;
   white-space: nowrap;
 }
